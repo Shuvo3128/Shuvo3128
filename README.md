@@ -68,68 +68,36 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 
 # 🚀 Technical Expertise
 
-<table>
-<tr>
-<td width="50%">
+### 🤖 AI & Generative AI
 
-### 🤖 Artificial Intelligence
-
-- Large Language Models (LLMs)
-- Retrieval Augmented Generation (RAG)
-- Agentic AI Systems
-- Prompt Engineering
-- AI Assistants
-- Multimodal AI
-- NLP
-- AI Automation
-
-</td>
-
-<td width="50%">
+![LLMs](https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-FF6B35?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-00C896?style=for-the-badge)
+![Multimodal AI](https://img.shields.io/badge/Multimodal_AI-E91E63?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-673AB7?style=for-the-badge)
 
 ### ⚙️ Backend Engineering
 
-- FastAPI
-- Flask
-- REST APIs
-- Microservices
-- System Design
-- API Integrations
-- Authentication
-- Database Design
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-1976D2?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-FF9800?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-795548?style=for-the-badge)
 
 ### 📊 Machine Learning
 
-- Scikit-Learn
-- TensorFlow
-- Deep Learning
-- Data Analysis
-- Feature Engineering
-- Model Training
-- Model Deployment
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-3F51B5?style=for-the-badge)
+![Model Deployment](https://img.shields.io/badge/Model_Deployment-4CAF50?style=for-the-badge)
 
-</td>
+### 🔄 Automation & Integrations
 
-<td width="50%">
-
-### 🔄 Automation
-
-- n8n
-- AI Agents
-- CRM Integrations
-- Lead Intelligence
-- Workflow Engineering
-- Business Automation
-
-</td>
-</tr>
-</table>
+![n8n](https://img.shields.io/badge/n8n-FF6D00?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-FF4081?style=for-the-badge)
+![CRM Integration](https://img.shields.io/badge/CRM_Integration-00BCD4?style=for-the-badge)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-8BC34A?style=for-the-badge)
 
 ---
 

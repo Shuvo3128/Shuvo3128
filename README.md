@@ -1,58 +1,65 @@
-<!-- ================= HERO SECTION ================= -->
+<!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:00C9FF,100:7F5AF0&text=Shuvo%20Biswas&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7F5AF0&height=250&section=header&text=Shuvo%20Biswas&fontSize=55&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=AI+Engineer+%7C+AI+Team+Lead;LLM+%7C+RAG+%7C+Agentic+AI;FastAPI+Backend+Developer;AI+Automation+Architect;Building+Production-Ready+AI+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=AI+Engineer+%7C+Team+Lead;LLMs+%7C+RAG+%7C+Agentic+AI;FastAPI+Backend+Developer;AI+Automation+Architect;Building+Production-Ready+AI+Systems" />
 </p>
 
 <h3 align="center">
-🚀 Building Intelligent AI Solutions That Create Real Business Impact
+🚀 Building Scalable AI Solutions for Real-World Impact
 </h3>
 
 ---
 
 # 👨‍💻 About Me
 
-I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing and deploying scalable AI systems, intelligent automation workflows, and production-ready machine learning applications.
+Hi, I'm **Shuvo Biswas**, an AI Engineer and Team Lead passionate about building intelligent systems, AI-powered automation, and scalable backend architectures.
 
 - 🏢 AI Engineer & Team Lead at **Softvence Agency**
-- 🏢 Working on enterprise projects for **Betopia Group**
-- 🤖 Specialized in **LLMs, RAG, Agentic AI, AI Automation**
-- ⚙️ Expert in **FastAPI, Backend Systems & AI APIs**
-- 🚀 Building real-world AI products from idea to deployment
+- 🚀 Working on enterprise solutions for **Betopia Group**
+- 🤖 Specialized in **LLMs, RAG, Agentic AI & AI Automation**
+- ⚙️ Experienced in **FastAPI, Backend Systems & API Integrations**
 - 📈 Leading AI initiatives and mentoring development teams
-- 🌍 Passionate about solving complex business problems using AI
+- 🌍 Focused on solving real-world business problems using AI
 
 ---
 
 # 💼 Professional Experience
 
-## 🏢 Softvence Agency
-
-### AI Engineer & Team Lead
-
-📅 March 2026 – Present
+## 🏢 AI Engineer & Team Lead
+### Softvence Agency | Betopia Group
+📅 March 2025 – Present
 
 ### Responsibilities
 
-✅ Leading AI development projects
+- Architecting and deploying production-grade AI solutions
+- Designing enterprise-scale RAG and Agentic AI systems
+- Building AI Agents and intelligent automation workflows
+- Developing scalable FastAPI backend services
+- Integrating enterprise APIs and cloud services
+- Mentoring AI engineers and developers
+- Optimizing AI systems for scalability and performance
 
-✅ Designing scalable AI architectures
+**Tech Stack:** Python • FastAPI • LLMs • RAG • Agentic AI • n8n • Docker
 
-✅ Building LLM & RAG systems
+---
 
-✅ Developing AI Agents & Automation
+## 🔬 Research Assistant
+### Bangladesh University of Business & Technology (BUBT)
+📅 2024 – 2025
 
-✅ FastAPI Backend Development
+### Responsibilities
 
-✅ AI Workflow Automation using n8n
+- Conducted research in AI, ML, and NLP
+- Developed and evaluated machine learning models
+- Performed data preprocessing and feature engineering
+- Assisted with technical reports and research publications
+- Collaborated with faculty on AI-focused research projects
 
-✅ Mentoring Developers & Engineers
-
-✅ Production Deployment & Optimization
+**Tech Stack:** Python • TensorFlow • Scikit-Learn • NLP • Deep Learning
 
 ---
 
@@ -60,7 +67,7 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 
 ## Bachelor of Science in Computer Science & Engineering
 
-🏛 Bangladesh University of Business and Technology (BUBT)
+🏛 Bangladesh University of Business & Technology (BUBT)
 
 📅 2021 – 2025
 
@@ -90,69 +97,70 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 ![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-3F51B5?style=for-the-badge)
-![Model Deployment](https://img.shields.io/badge/Model_Deployment-4CAF50?style=for-the-badge)
 
-### 🔄 Automation & Integrations
+### 🔄 Automation
 
 ![n8n](https://img.shields.io/badge/n8n-FF6D00?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-FF4081?style=for-the-badge)
-![CRM Integration](https://img.shields.io/badge/CRM_Integration-00BCD4?style=for-the-badge)
 ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-8BC34A?style=for-the-badge)
 
 ---
 
 # 🛠 Tech Stack
 
-### Programming Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,mysql" />
-</p>
-
-### AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/HuggingFace-FFD43B?style=for-the-badge&logo=huggingface&logoColor=black">
-<img src="https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask" />
-</p>
-
-### Automation
-
-<p>
-<img src="https://img.shields.io/badge/n8n-FF6D00?style=for-the-badge&logo=n8n&logoColor=white">
-</p>
-
-### DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql,fastapi,flask,tensorflow,docker,git,github,vscode" />
 </p>
 
 ---
 
+# 🌟 Featured Projects
+
+## 📈 Sales Forecasting & Data Analysis
+🔗 https://github.com/Shuvo3128/Time-series-
+
+Demand forecasting solution using Time Series Analysis, ARIMA, and Machine Learning techniques.
+
+---
+
+## 🧑‍💼 RAG-Powered HR Knowledge & Workforce Management Platform
+🔗 https://github.com/Shuvo3128/Delikat-HR-Bot-n8n-Telegram-
+
+AI-powered HR assistant using OpenAI, Qdrant, Telegram, and n8n.
+
+---
+
+## 🩺 Multi-Head CNN & Vision Transformer Framework for Pneumonia Detection
+🔗 https://github.com/Shuvo3128/Chest-X-Ray-Images-Pneumonia-Multi-Head-Model
+
+Deep learning-based medical imaging system for pneumonia detection.
+
+---
+
+## 🤖 AI-Powered Customer Support Chatbot
+🔗 https://github.com/Shuvo3128/Customer-support-chatbot-with-escalation
+
+RAG-powered support assistant with escalation workflows.
+
+---
+
+## 🧠 LLM Enhancement using RAG & Tool-Calling Agents
+🔗 https://github.com/Shuvo3128/LLM-Improvement-with-RAG-End-to-End-Chatbot-Development-tool-calling-agents
+
+Advanced conversational AI using LangChain agents and RAG.
+
+---
 
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Shuvo3128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shuvo3128&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Shuvo3128&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -160,15 +168,7 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 # 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+<img src="https://github-profile-trophy.vercel.app/?username=Shuvo3128&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1"/>
 </p>
 
 ---
@@ -177,19 +177,19 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 
 <p align="center">
 
-<a href="https://www.linkedin.com/">
+<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shuvo-biswas-a5024b313/)">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
-<a href="https://www.facebook.com/">
+<a href="YOUR_FACEBOOK_URL">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
 </a>
 
-<a href="mailto:yourmail@gmail.com">
+<a href="mailto:YOUR_EMAIL">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
-<a href="https://wa.me/8801XXXXXXXXX">
+<a href="https://wa.me/YOUR_WHATSAPP">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
 
@@ -197,10 +197,10 @@ I'm **Shuvo Biswas**, an AI Engineer and AI Team Lead passionate about designing
 
 ---
 
-# 📈 Profile Views
+# 👀 Profile Views
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Shuvo3128&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </p>
 
 ---
